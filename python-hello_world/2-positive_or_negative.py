@@ -1,7 +1,8 @@
 #!/usr/bin/python3
-if a > 0:
-	print(a, 'is positive')
-elif a < 0:
-	print(a, 'is negative')
+number = -4
+if number > 0:
+	print(number, 'is positive')
+elif number < 0:
+	print(number, 'is negative')
 else:
-	print(a, 'is zero')
+	print(number, 'is zero')
